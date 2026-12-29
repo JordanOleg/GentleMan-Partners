@@ -133,8 +133,8 @@ h2 { font: 500 48px/56px var(--serif); letter-spacing: -.02em; }
 .points li { padding: 18px 16px 18px 20px; border-left: 2px solid var(--gold-500); background: var(--ivory); }
 .points h3 { font: 700 14px/20px var(--sans); color: var(--navy); }
 .points p { margin-top: 10px; font-size: 12px; line-height: 20px; color: var(--gray); }
-.map { margin-top: 16px; padding: 58px 0 55px; background: var(--navy); }
-.map img { width: 73.2%; margin-left: 9.65%; }
+.map { margin-top: 16px; }
+.map img { display: block; width: 100%; height: auto; }
 .map .eyebrow { letter-spacing: .16em; color: var(--gold-500); }
 .map__intl { margin: 33px 0 0 38.8%; }
 .map__global { margin: 12px 0 0 15.6%; }
